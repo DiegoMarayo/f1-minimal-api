@@ -53,7 +53,7 @@ O projeto utiliza arrays em memória para simular um banco de dados, permitindo 
 ### 1) Clonar o repositório
 
 ```
-git clone https://github.com/SEU-USUARIO/f1-minimal-api.git
+git clone https://github.com/DiegoMarayo/f1-minimal-api.git
 ```
 
 ### 2) Acessar a pasta do projeto
